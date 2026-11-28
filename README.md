@@ -71,6 +71,11 @@ python -m http.server 8000
 ```
 three (0.187.0) and web-ifc (0.0.81, including its `.wasm`) are loaded from jsdelivr through an import map, and the sample model is fetched from raw.githubusercontent.com at a pinned commit, so you need a network connection. To look at your own model, use the file input under the viewer.
 
+## Contact
+
+- ClickAndSay: [hello@clickandsay.com](mailto:hello@clickandsay.com)
+- Wild Digital Moments (the studio behind ClickAndSay): [studio@wilddigitalmoments.com](mailto:studio@wilddigitalmoments.com)
+
 ## License
 
 The example code in this repository is MIT licensed (see `LICENSE`). The ClickAndSay service and its widget (`client.js`) are not MIT and are not part of this repository; they are loaded from [clickandsay.com](https://clickandsay.com) under that service's own terms.
